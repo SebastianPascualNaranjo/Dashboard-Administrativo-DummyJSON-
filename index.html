@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Administrativo de Productos</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <h2>Dashboard Administrativo de Productos</h2>
+
+  <div class="acciones">
+    <input type="text" id="busqueda" placeholder="Buscar producto..." />
+    <button id="btnNuevo">+ Nuevo Producto</button>
+  </div>
+</header>
+
+<section class="filtros">
+  <select id="selectCategoria">
+    <option value="">Todas las categorías</option>
+  </select>
+
+  <select id="ordenar">
+    <option value="">Sin ordenar</option>
+    <option value="title-asc">Título (principio a fin)</option>
+    <option value="title-desc">Título (fin a principio)</option>
+    <option value="price-asc">Precio (menor-mayor)</option>
+    <option value="price-desc">Precio (mayor-menor)</option>
+  </select>
+</section>
+
+<main>
+<table>
+<thead>
+<tr>
+  <th>ID</th>
+  <th>Foto</th>
+  <th>Título</th>
+  <th>Precio</th>
+  <th>Categoría</th>
+  <th>Acciones</th>
+</tr>
+</thead>
+
+<tbody id="tablaProductos"></tbody>
+</table>
+</main>
+
+<footer class="paginacion">
+  <button id="anterior">Anterior</button>
+  <span id="infoPagina"></span>
+  <button id="siguiente">Siguiente</button>
+</footer>
+
+<script src="productos.js"></script>
+</body>
+</html>
